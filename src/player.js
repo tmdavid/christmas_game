@@ -72,7 +72,7 @@ function waitingHTML() {
     <p>Your baby photo is safely tucked under the tree. Hang tight on this screen while the rest of the marketing elves join the room. As soon as we start, questions will pop up right here and scores will tally automatically.</p>
     <p class="fl small">Playing on a different computer on the day?</p>
     <p class="hint dark">Open your personal link there. Keep it to yourself: it lets anyone answer as you.</p>
-    <div class="linkrow"><input type="text" readonly value="${esc(personalLink())}" aria-label="Your personal game link"><button class="btn dark" type="button" data-a="copy">${copied ? 'Copied' : 'Copy'}</button></div>
+    <div class="linkrow"><input type="text" readonly value="${esc(personalLink())}" aria-label="Your personal game link"><button class="btn primary" type="button" data-a="copy">${copied ? 'Copied' : 'Get ready to play'}</button></div>
     <div class="row"><button class="btn ghost dark" data-a="edit">Change my name or photo</button></div>
   </div>`;
 }
